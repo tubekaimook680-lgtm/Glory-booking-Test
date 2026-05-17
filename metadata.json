@@ -1,0 +1,6 @@
+{
+  "name": "The Glory Visa Booking",
+  "description": "Premium visa consultation and booking services for global travelers and residents in Thailand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
